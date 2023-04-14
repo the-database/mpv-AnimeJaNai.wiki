@@ -1,4 +1,12 @@
-# Benchmarks 
+# Overview
+
+This page includes benchmarks for various hardware configurations tested against various upscaling configurations. In order to run 23.976 fps video smoothly in mpv, a benchmark fps of 30 or higher is recommended. 
+
+# Running Benchmarks
+
+To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmark_all.bat` file in the `portable_config\shaders` directory in your mpv folder. After running benchmarks for several minutes, a `benchmark.txt` file will be saved in the same directory as the `bat` file. This contains the benchmark results in a table in markdown format which can be pasted directly to this wiki. If you have hardware which has not been benchmarked on this wiki and you would like to contribute, feel free to run a benchmark and paste your benchmark results to this wiki. Please include the GPU and CPU which were used in your benchmarks. 
+
+# Benchmark Results
 
 ##  RTX 4090
 ### RTX 4090 + i9-13900K
