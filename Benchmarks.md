@@ -35,8 +35,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|170.09 fps|85.04 fps|73.97 fps|50.37 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|241.05 fps|130.73 fps|86.95 fps|63.64 fps|
 
-
-### RTX 4090 + i7-9700K
+### RTX 4090 + i7-9700K Num-Threads 8 + FP32
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|353.19 fps|209.63 fps|131.72 fps|65.83 fps|29.95 fps
@@ -48,6 +47,45 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_SuperUltraCompact)|137.49 fps|75.89 fps|55.88 fps||
 |4x (2x_UltraCompact+2x_UltraCompact)|96.90 fps|56.12 fps|42.55 fps|29.05 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|147.96 fps|80.79 fps|60.88 fps|40.53 fps|
+
+### RTX 4090 + i7-9700K Num-Threads 4 + FP32
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|363.73 fps|209.92 fps|131.71 fps|66.10 fps|30.05 fps
+|2x (2x_UltraCompact)|496.65 fps|288.08 fps|188.55 fps|91.72 fps|41.59 fps
+|2x (2x_SuperUltraCompact)|676.13 fps|400.41 fps|280.93 fps|132.89 fps|58.24 fps
+|4x (2x_Compact+2x_Compact)|69.43 fps|40.16 fps|30.36 fps|20.54 fps|
+|4x (2x_Compact+2x_UltraCompact)|93.47 fps|53.74 fps|39.92 fps||
+|4x (2x_Compact+2x_SuperUltraCompact)|129.84 fps|71.39 fps|51.27 fps||
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|141.90 fps|76.89 fps|56.96 fps||
+|4x (2x_UltraCompact+2x_UltraCompact)|99.58 fps|56.75 fps|43.84 fps|29.76 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|150.43 fps|83.32 fps|61.41 fps|40.36 fps|
+
+### RTX 4090 + i7-9700K Num-Threads 8 + FP16
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|432.75 fps|250.77 fps|153.95 fps|77.86 fps|35.69 fps
+|2x (2x_UltraCompact)|665.83 fps|388.09 fps|247.28 fps|123.18 fps|56.59 fps
+|2x (2x_SuperUltraCompact)|1082.45 fps|674.03 fps|482.36 fps|223.78 fps|97.53 fps
+|4x (2x_Compact+2x_Compact)|82.44 fps|47.87 fps|35.96 fps|24.01 fps|
+|4x (2x_Compact+2x_UltraCompact)|119.16 fps|68.79 fps|50.53 fps||
+|4x (2x_Compact+2x_SuperUltraCompact)|190.47 fps|102.23 fps|71.82 fps||
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|220.47 fps|116.64 fps|86.61 fps||
+|4x (2x_UltraCompact+2x_UltraCompact)|131.07 fps|75.32 fps|57.57 fps|39.00 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|256.33 fps|132.99 fps|102.68 fps|66.93 fps|
+
+### RTX 4090 + i7-9700K Num-Threads 4 + FP16
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|442.10 fps|250.38 fps|154.00 fps|78.06 fps|35.75 fps
+|2x (2x_UltraCompact)|669.76 fps|388.97 fps|246.61 fps|123.01 fps|56.63 fps
+|2x (2x_SuperUltraCompact)|1104.46 fps|664.93 fps|460.40 fps|217.16 fps|96.76 fps
+|4x (2x_Compact+2x_Compact)|82.33 fps|47.91 fps|35.96 fps|24.25 fps|
+|4x (2x_Compact+2x_UltraCompact)|119.23 fps|68.80 fps|50.57 fps||
+|4x (2x_Compact+2x_SuperUltraCompact)|192.09 fps|103.37 fps|71.16 fps||
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|222.64 fps|117.66 fps|86.24 fps||
+|4x (2x_UltraCompact+2x_UltraCompact)|132.32 fps|75.98 fps|57.65 fps|39.02 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|251.84 fps|131.50 fps|96.63 fps|67.26 fps|
 
 ## RTX 3080 
 ### RTX 3080 + i7-6700K
