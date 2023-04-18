@@ -22,7 +22,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|138.84 fps|69.46 fps|50.88 fps|35.67 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|140.56 fps|73.63 fps|50.25 fps|36.13 fps|
 
-### RTX 4090 + i9-13900K (fp16 test)
+### RTX 4090 + i9-13900K fp16 
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|514.26 fps|288.30 fps|176.22 fps|88.67 fps|40.08 fps
@@ -34,6 +34,20 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_SuperUltraCompact)|236.86 fps|128.11 fps|89.18 fps||
 |4x (2x_UltraCompact+2x_UltraCompact)|170.09 fps|85.04 fps|73.97 fps|50.37 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|241.05 fps|130.73 fps|86.95 fps|63.64 fps|
+
+### RTX 4090 + i9-13900K fp16 infStreams=4 --builderOptimizationLevel=4
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|489.77 fps|265.88 fps|159.47 fps|79.63 fps|35.69 fps
+|2x (2x_UltraCompact)|850.09 fps|466.03 fps|316.13 fps|143.09 fps|60.32 fps
+|2x (2x_SuperUltraCompact)|1439.70 fps|632.65 fps|468.53 fps|193.16 fps|87.23 fps
+|4x (2x_Compact+2x_Compact)|85.96 fps|48.41 fps|36.29 fps|24.63 fps|
+|4x (2x_Compact+2x_UltraCompact)|136.99 fps|76.72 fps|55.43 fps||
+|4x (2x_Compact+2x_SuperUltraCompact)|251.37 fps|119.62 fps|88.04 fps||
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|267.42 fps|124.10 fps|95.93 fps||
+|4x (2x_UltraCompact+2x_UltraCompact)|153.56 fps|85.90 fps|65.66 fps|44.79 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|265.77 fps|124.47 fps|94.29 fps|64.90 fps|
+
 
 ### RTX 4090 + i7-9700K Num-Threads 8 + FP32
 ||480x360|640x480|768x576|1280x720|1920x1080|
