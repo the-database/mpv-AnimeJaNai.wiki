@@ -88,7 +88,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|251.84 fps|131.50 fps|96.63 fps|67.26 fps|
 
 ## RTX 3080 
-### RTX 3080 + i7-6700K
+### RTX 3080 + i7-6700K + Num-Threads 4 + FP32
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|197.20 fps|120.57 fps|86.23 fps|43.79 fps|19.81 fps
@@ -100,6 +100,19 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_SuperUltraCompact)|109.75 fps|60.37 fps|40.25 fps||
 |4x (2x_UltraCompact+2x_UltraCompact)|81.34 fps|47.08 fps|36.31 fps|24.63 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|111.30 fps|60.45 fps|40.02 fps|27.72 fps|
+
+### RTX 3080 + i7-6700K + Num-Threads 4 + FP16
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|203.87 fps|123.46 fps|88.21 fps|44.56 fps|19.97 fps
+|2x (2x_UltraCompact)|377.61 fps|228.41 fps|163.00 fps|81.98 fps|36.81 fps
+|2x (2x_SuperUltraCompact)|745.08 fps|337.44 fps|313.44 fps|135.88 fps|64.91 fps
+|4x (2x_Compact+2x_Compact)|45.25 fps|26.29 fps|20.22 fps|13.74 fps|
+|4x (2x_Compact+2x_UltraCompact)|70.38 fps|41.14 fps|31.35 fps||
+|4x (2x_Compact+2x_SuperUltraCompact)|124.56 fps|73.80 fps|54.67 fps||
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|171.84 fps|98.77 fps|68.80 fps||
+|4x (2x_UltraCompact+2x_UltraCompact)|83.79 fps|48.48 fps|37.41 fps|25.58 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|184.14 fps|98.06 fps|69.14 fps|44.88 fps|
 
 ## RTX 3070
 ### RTX 3070 + AMD 5900x
