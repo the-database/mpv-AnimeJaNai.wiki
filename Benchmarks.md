@@ -49,6 +49,21 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|265.77 fps|124.47 fps|94.29 fps|64.90 fps|
 
 
+### RTX 4090 + i9-13900K fp16 infStreams=4 --builderOptimizationLevel=4 (Redo)
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|517.10 fps|287.42 fps|174.83 fps|88.45 fps|40.17 fps
+|2x (2x_UltraCompact)|906.39 fps|514.46 fps|322.76 fps|163.41 fps|73.54 fps
+|2x (2x_SuperUltraCompact)|1511.68 fps|693.34 fps|478.79 fps|203.00 fps|92.17 fps
+|4x (2x_Compact+2x_Compact)|93.72 fps|54.26 fps|40.64 fps|27.67 fps|
+|4x (2x_Compact+2x_UltraCompact)|149.37 fps|86.21 fps|62.64 fps||
+|4x (2x_Compact+2x_SuperUltraCompact)|271.53 fps|142.63 fps|96.53 fps||
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|279.71 fps|143.53 fps|99.28 fps||
+|4x (2x_UltraCompact+2x_UltraCompact)|171.31 fps|98.30 fps|74.76 fps|50.81 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|281.62 fps|142.64 fps|96.06 fps|66.95 fps|
+
+
+
 ### RTX 4090 + i7-9700K Num-Threads 8 + FP32
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
