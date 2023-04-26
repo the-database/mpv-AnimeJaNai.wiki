@@ -157,7 +157,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|197.31 fps|111.17 fps|76.90 fps|49.55 fps|
 
 ## RTX 3070 Ti
-### RTX 3070 Ti + AMD Ryzen 5900x
+### RTX 3070 Ti + AMD Ryzen 5900x ([aloola18](https://github.com/aloola18))
 
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
