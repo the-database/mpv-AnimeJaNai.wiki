@@ -62,7 +62,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|171.31 fps|98.30 fps|74.76 fps|50.81 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|281.62 fps|142.64 fps|96.06 fps|66.95 fps|
 
-## RTX 4090 + i9-13900K ([your-eggcellency](https://github.com/your-eggcellency))
+### RTX 4090 + i9-13900K ([your-eggcellency](https://github.com/your-eggcellency))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|483.59 fps|276.37 fps|183.20 fps|91.37 fps|41.36 fps
