@@ -76,7 +76,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|365.18 fps|195.49 fps|142.42 fps|104.23 fps|
 
 
-### RTX 4090 + i7-9700K Num-Threads 8 + FP32
+### RTX 4090 + i7-9700K Num-Threads 8 + FP32 ([422415](https://github.com/422415))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|353.19 fps|209.63 fps|131.72 fps|65.83 fps|29.95 fps
@@ -89,7 +89,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|96.90 fps|56.12 fps|42.55 fps|29.05 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|147.96 fps|80.79 fps|60.88 fps|40.53 fps|
 
-### RTX 4090 + i7-9700K Num-Threads 4 + FP32
+### RTX 4090 + i7-9700K Num-Threads 4 + FP32 ([422415](https://github.com/422415))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|363.73 fps|209.92 fps|131.71 fps|66.10 fps|30.05 fps
@@ -102,7 +102,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|99.58 fps|56.75 fps|43.84 fps|29.76 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|150.43 fps|83.32 fps|61.41 fps|40.36 fps|
 
-### RTX 4090 + i7-9700K Num-Threads 8 + FP16
+### RTX 4090 + i7-9700K Num-Threads 8 + FP16 ([422415](https://github.com/422415))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|432.75 fps|250.77 fps|153.95 fps|77.86 fps|35.69 fps
@@ -115,7 +115,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|131.07 fps|75.32 fps|57.57 fps|39.00 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|256.33 fps|132.99 fps|102.68 fps|66.93 fps|
 
-### RTX 4090 + i7-9700K Num-Threads 4 + FP16
+### RTX 4090 + i7-9700K Num-Threads 4 + FP16 ([422415](https://github.com/422415))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|442.10 fps|250.38 fps|154.00 fps|78.06 fps|35.75 fps
@@ -129,7 +129,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|251.84 fps|131.50 fps|96.63 fps|67.26 fps|
 
 ## RTX 3080 
-### RTX 3080 + i7-6700K + Num-Threads 4 + FP32
+### RTX 3080 + i7-6700K + Num-Threads 4 + FP32 ([422415](https://github.com/422415))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|197.20 fps|120.57 fps|86.23 fps|43.79 fps|19.81 fps
@@ -142,7 +142,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|81.34 fps|47.08 fps|36.31 fps|24.63 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|111.30 fps|60.45 fps|40.02 fps|27.72 fps|
 
-### RTX 3080 + i7-6700K + Num-Threads 4 + FP16
+### RTX 3080 + i7-6700K + Num-Threads 4 + FP16 ([422415](https://github.com/422415))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|203.87 fps|123.46 fps|88.21 fps|44.56 fps|19.97 fps
@@ -155,7 +155,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|83.79 fps|48.48 fps|37.41 fps|25.58 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|184.14 fps|98.06 fps|69.14 fps|44.88 fps|
 
-### RTX 3080 + i7-6700K + Num-Threads 8 + FP16
+### RTX 3080 + i7-6700K + Num-Threads 8 + FP16 ([422415](https://github.com/422415))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|203.14 fps|123.13 fps|88.06 fps|43.76 fps|19.75 fps
@@ -185,7 +185,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 
 
 ## RTX 3070
-### RTX 3070 + AMD 5900x
+### RTX 3070 + AMD 5900x ([422415](https://github.com/422415))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|139.25 fps|89.38 fps|62.93 fps|29.90 fps|13.74 fps
