@@ -75,6 +75,18 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|162.68 fps|93.60 fps|71.54 fps|48.40 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|365.18 fps|195.49 fps|142.42 fps|104.23 fps|
 
+### RTX 4090 + Ryzen 5900x
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|530.07 fps|283.73 fps|181.28 fps|77.83 fps|35.82 fps
+|2x (2x_UltraCompact)|968.65 fps|414.81 fps|335.90 fps|160.49 fps|68.16 fps
+|2x (2x_SuperUltraCompact)|1521.37 fps|893.56 fps|604.91 fps|308.41 fps|134.09 fps
+|4x (2x_Compact+2x_Compact)|97.93 fps|41.65 fps|36.45 fps|26.43 fps|
+|4x (2x_Compact+2x_UltraCompact)|155.95 fps|66.21 fps|64.82 fps|39.25 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|308.27 fps|136.34 fps|85.52 fps|58.14 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|370.88 fps|160.92 fps|136.28 fps|82.54 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|133.74 fps|84.43 fps|69.45 fps|43.29 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|379.71 fps|175.97 fps|141.87 fps|92.71 fps|
 
 ### RTX 4090 + i7-9700K Num-Threads 8 + FP32 ([422415](https://github.com/422415))
 ||480x360|640x480|768x576|1280x720|1920x1080|
