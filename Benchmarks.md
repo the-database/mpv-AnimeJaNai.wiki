@@ -155,7 +155,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|308.08 fps|174.35 fps|119.94 fps|85.43 fps|
 
 ## RTX 4070 Ti
-RTX 4070 TI + Ryzen 5 5600G ([animeojisan](https://github.com/animeojisan))
+### RTX 4070 TI + Ryzen 5 5600G ([animeojisan](https://github.com/animeojisan))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|254.65 fps|132.56 fps|93.55 fps|45.74 fps|20.27 fps
