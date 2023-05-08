@@ -223,7 +223,7 @@ RTX 4070 TI + Ryzen 5 5600G ([animeojisan](https://github.com/animeojisan))
 |4x (2x_UltraCompact+2x_UltraCompact)|63.72 fps|36.20 fps|28.04 fps|19.09 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|138.84 fps|80.42 fps|62.47 fps|41.40 fps|
 
-### NVIDIA RTX 3070 Ti + Ryzen 5 5600 ([RoyalQX](https://github.com/RoyalQX))
+### RTX 3070 Ti + Ryzen 5 5600 ([RoyalQX](https://github.com/RoyalQX))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|162.49 fps|93.22 fps|67.31 fps|31.57 fps|15.65 fps
