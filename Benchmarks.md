@@ -249,3 +249,17 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_SuperUltraCompact)|98.19 fps|56.60 fps|44.58 fps||
 |4x (2x_UltraCompact+2x_UltraCompact)|55.85 fps|32.18 fps|23.96 fps|16.28 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|120.56 fps|73.30 fps|54.45 fps|37.07 fps|
+
+## RTX 3060
+### RTX 3060 12GB + Ryzen 5 5600X with PBO enabled + 32GB DDR4 3200Mhz Ram (4x8GB) ((Kimi0n)[https://github.com/Kimi0n])
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|113.86 fps|66.14 fps|46.68 fps|20.60 fps|9.27 fps
+|2x (2x_UltraCompact)|211.46 fps|123.16 fps|86.52 fps|37.88 fps|18.28 fps
+|2x (2x_SuperUltraCompact)|628.99 fps|367.28 fps|260.99 fps|110.11 fps|57.36 fps
+|4x (2x_Compact+2x_Compact)|23.78 fps|13.55 fps|10.44 fps|6.89 fps|
+|4x (2x_Compact+2x_UltraCompact)|37.52 fps|21.42 fps|16.23 fps|9.97 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|67.93 fps|39.39 fps|28.96 fps|15.65 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|93.88 fps|53.87 fps|40.53 fps|23.68 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|44.14 fps|25.23 fps|19.40 fps|11.77 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|133.48 fps|76.20 fps|59.18 fps|33.98 fps|
