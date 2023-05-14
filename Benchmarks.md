@@ -251,7 +251,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|120.56 fps|73.30 fps|54.45 fps|37.07 fps|
 
 ## RTX 3060
-### RTX 3060 12GB + Ryzen 5 5600X with PBO enabled + 32GB DDR4 3200Mhz Ram (4x8GB) ((Kimi0n)[https://github.com/Kimi0n])
+### RTX 3060 12GB + Ryzen 5 5600X with PBO enabled + 32GB DDR4 3200Mhz Ram (4x8GB) ([Kimi0n](https://github.com/Kimi0n))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|113.86 fps|66.14 fps|46.68 fps|20.60 fps|9.27 fps
