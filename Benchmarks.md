@@ -208,6 +208,20 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|83.53 fps|48.41 fps|37.29 fps|25.00 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|197.31 fps|111.17 fps|76.90 fps|49.55 fps|
 
+### RTX 3080 12G + i5 12600k + 16GB DDR4 3600MHz RAM (2 x 8GB) ([AlteriaX](https://github.com/AlteriaX))
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|240.89 fps|143.15 fps|101.94 fps|51.05 fps|23.06 fps
+|2x (2x_UltraCompact)|404.59 fps|239.46 fps|169.87 fps|84.12 fps|38.05 fps
+|2x (2x_SuperUltraCompact)|896.09 fps|536.44 fps|391.25 fps|194.05 fps|88.24 fps
+|4x (2x_Compact+2x_Compact)|52.35 fps|30.23 fps|23.31 fps|16.03 fps|
+|4x (2x_Compact+2x_UltraCompact)|76.19 fps|44.05 fps|33.60 fps|21.82 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|124.32 fps|72.34 fps|54.23 fps|32.39 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|156.80 fps|90.88 fps|68.65 fps|42.78 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|87.26 fps|50.18 fps|38.78 fps|26.20 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|198.58 fps|115.12 fps|88.64 fps|60.41 fps|
+
+
 ## RTX 3070 Ti
 ### RTX 3070 Ti + AMD Ryzen 5900x ([aloola18](https://github.com/aloola18))
 
@@ -263,3 +277,17 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_SuperUltraCompact)|93.88 fps|53.87 fps|40.53 fps|23.68 fps|
 |4x (2x_UltraCompact+2x_UltraCompact)|44.14 fps|25.23 fps|19.40 fps|11.77 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|133.48 fps|76.20 fps|59.18 fps|33.98 fps|
+
+### RTX 3060 Laptop 6GB (105W) + Intel i5-10500H + 16GB DDR4 2933MHz RAM (2 x 8GB) ([AlteriaX](https://github.com/AlteriaX))
+
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|107.59 fps|61.59 fps|42.79 fps|21.91 fps|9.60 fps
+|2x (2x_UltraCompact)|177.20 fps|99.31 fps|68.37 fps|34.68 fps|15.43 fps
+|2x (2x_SuperUltraCompact)|574.37 fps|331.01 fps|229.27 fps|113.49 fps|50.10 fps
+|4x (2x_Compact+2x_Compact)|22.12 fps|12.71 fps|9.58 fps|6.81 fps|
+|4x (2x_Compact+2x_UltraCompact)|31.51 fps|17.67 fps|13.36 fps|9.28 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|62.11 fps|35.11 fps|25.45 fps|15.49 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|80.94 fps|44.88 fps|32.93 fps|20.57 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|35.64 fps|19.85 fps|15.19 fps|10.90 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|118.80 fps|65.62 fps|50.30 fps|34.95 fps|
