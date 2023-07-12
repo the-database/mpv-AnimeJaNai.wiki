@@ -140,6 +140,21 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|132.32 fps|75.98 fps|57.65 fps|39.02 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|251.84 fps|131.50 fps|96.63 fps|67.26 fps|
 
+### RTX 4090 + i9-13900K (RIFE enabled on all benchmarks)
+
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|126.49 fps|94.16 fps|62.99 fps|33.13 fps|19.48 fps
+|2x (2x_UltraCompact)|82.62 fps|67.96 fps|70.41 fps|34.92 fps|21.88 fps
+|2x (2x_SuperUltraCompact)|85.34 fps|77.13 fps|77.13 fps|36.83 fps|25.22 fps
+|4x (2x_Compact+2x_Compact)|42.16 fps|24.60 fps|19.85 fps|16.97 fps|
+|4x (2x_Compact+2x_UltraCompact)|48.46 fps|31.02 fps|24.39 fps|21.04 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|52.11 fps|33.77 fps|27.26 fps|21.94 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|52.35 fps|34.94 fps|27.57 fps|23.87 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|48.27 fps|32.02 fps|26.21 fps|21.01 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|49.37 fps|36.42 fps|30.38 fps|23.10 fps|
+
+
 ## RTX 4080
 ### 7950x(No PBO) + 5600Mhz DDR5(2x) + RTX4080 ([hooke007](https://github.com/hooke007))
 ||480x360|640x480|768x576|1280x720|1920x1080|
