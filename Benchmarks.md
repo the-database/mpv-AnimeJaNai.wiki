@@ -308,6 +308,21 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|44.14 fps|25.23 fps|19.40 fps|11.77 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|133.48 fps|76.20 fps|59.18 fps|33.98 fps|
 
+
+### RTX 3060 + i3-10100 + 16gb ddr4 2400MHZ (2 x 8) ([waffle2022](https://github.com/waffle2022))
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|94.73 fps|54.57 fps|38.14 fps|18.72 fps|8.31 fps
+|2x (2x_UltraCompact)|185.62 fps|108.06 fps|75.90 fps|37.25 fps|16.60 fps
+|2x (2x_SuperUltraCompact)|341.07 fps|199.07 fps|140.08 fps|68.12 fps|30.41 fps
+|4x (2x_Compact+2x_Compact)|19.73 fps|11.09 fps|8.53 fps|5.82 fps|
+|4x (2x_Compact+2x_UltraCompact)|33.19 fps|18.52 fps|13.96 fps|8.82 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|47.09 fps|26.86 fps|19.92 fps|11.73 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|61.51 fps|35.08 fps|26.64 fps|16.90 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|38.94 fps|22.16 fps|17.06 fps|11.47 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|72.37 fps|41.15 fps|31.73 fps|21.30 fps|
+
+
 ### RTX 3060 Laptop 6GB (105W) + Intel i5-10500H + 16GB DDR4 2933MHz RAM (2 x 8GB) ([AlteriaX](https://github.com/AlteriaX))
 
 ||480x360|640x480|768x576|1280x720|1920x1080|
