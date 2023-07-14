@@ -183,6 +183,20 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|85.29 fps|46.37 fps|35.81 fps|23.96 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|115.01 fps|65.29 fps|50.32 fps|33.36 fps|
 
+## RTX 4070
+### 4070 + i5-12400F (Aqua)
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|186.52 fps|108.00 fps|76.10 fps|37.13 fps|16.58 fps
+|2x (2x_UltraCompact)|338.34 fps|194.87 fps|137.26 fps|66.93 fps|29.65 fps
+|2x (2x_SuperUltraCompact)|573.97 fps|330.94 fps|224.17 fps|108.87 fps|49.13 fps
+|4x (2x_Compact+2x_Compact)|38.82 fps|22.00 fps|16.91 fps|11.46 fps|
+|4x (2x_Compact+2x_UltraCompact)|60.42 fps|34.03 fps|25.93 fps|16.57 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|83.42 fps|47.35 fps|35.28 fps|21.21 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|103.59 fps|58.59 fps|44.57 fps|28.48 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|69.88 fps|39.64 fps|30.28 fps|20.46 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|118.46 fps|66.96 fps|51.20 fps|34.35 fps|
+
 ## RTX 3080 
 ### RTX 3080 + i7-6700K + Num-Threads 4 + FP32 ([422415](https://github.com/422415))
 ||480x360|640x480|768x576|1280x720|1920x1080|
