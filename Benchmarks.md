@@ -362,3 +362,17 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_SuperUltraCompact)|80.94 fps|44.88 fps|32.93 fps|20.57 fps|
 |4x (2x_UltraCompact+2x_UltraCompact)|35.64 fps|19.85 fps|15.19 fps|10.90 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|118.80 fps|65.62 fps|50.30 fps|34.95 fps|
+
+### RTX 3050 Laptop 4GB (60W) + Ryzen 7 4800h + 16GB DDR4 3200MHz RAM (2 x 8GB) 
+
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|52.73 fps|29.46 fps|21.05 fps|10.20 fps|4.60 fps
+|2x (2x_UltraCompact)|94.09 fps|53.55 fps|37.52 fps|18.63 fps|8.36 fps
+|2x (2x_SuperUltraCompact)|270.14 fps|156.22 fps|108.31 fps|52.46 fps|23.41 fps
+|4x (2x_Compact+2x_Compact)|10.64 fps|6.13 fps|4.75 fps|3.21 fps|
+|4x (2x_Compact+2x_UltraCompact)|16.74 fps|9.67 fps|7.31 fps|4.63 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|30.44 fps|17.15 fps|12.38 fps|7.10 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|40.96 fps|22.93 fps|16.98 fps|10.45 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|19.86 fps|11.16 fps|8.66 fps|5.79 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|55.49 fps|31.25 fps|24.04 fps|16.31 fps|
