@@ -363,6 +363,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|35.64 fps|19.85 fps|15.19 fps|10.90 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|118.80 fps|65.62 fps|50.30 fps|34.95 fps|
 
+##  RTX 3050
 ### RTX 3050 Laptop 4GB (60W) + Ryzen 7 4800h + 16GB DDR4 3200MHz RAM (2 x 8GB) (!ahteyo)
 
 ||480x360|640x480|768x576|1280x720|1920x1080|
