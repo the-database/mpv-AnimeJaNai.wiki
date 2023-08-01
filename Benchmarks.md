@@ -184,6 +184,20 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|115.01 fps|65.29 fps|50.32 fps|33.36 fps|
 
 ## RTX 4070
+
+### RTX 4070 + Ryzen 7600X ([2ji3150](https://github.com/2ji3150))
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|194.04 fps|111.71 fps|78.88 fps|38.56 fps|17.25 fps
+|2x (2x_UltraCompact)|350.76 fps|201.60 fps|142.43 fps|69.68 fps|31.06 fps
+|2x (2x_SuperUltraCompact)|1051.49 fps|580.64 fps|389.00 fps|183.46 fps|81.71 fps
+|4x (2x_Compact+2x_Compact)|40.65 fps|22.92 fps|17.61 fps|11.95 fps|
+|4x (2x_Compact+2x_UltraCompact)|63.69 fps|35.79 fps|27.00 fps|17.24 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|112.22 fps|63.21 fps|45.83 fps|26.36 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|143.71 fps|81.86 fps|61.75 fps|37.85 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|72.80 fps|41.45 fps|31.83 fps|21.49 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|198.61 fps|111.73 fps|84.28 fps|56.58 fps|
+
 ### 4070 + i5-12400F (Aqua)
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
@@ -306,7 +320,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|120.56 fps|73.30 fps|54.45 fps|37.07 fps|
 
 ## RTX 3060TI (GDDR6)
-### RTX 3060TI + AMD 7600X ([2ji3150](https://github.com/2ji3150))
+### RTX 3060TI + Ryzen 7600X ([2ji3150](https://github.com/2ji3150))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|121.53 fps|69.76 fps|49.06 fps|24.83 fps|11.25 fps
