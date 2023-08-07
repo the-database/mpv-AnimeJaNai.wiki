@@ -62,6 +62,20 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|171.31 fps|98.30 fps|74.76 fps|50.81 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|281.62 fps|142.64 fps|96.06 fps|66.95 fps|
 
+### RTX 4090 + i9-13900K DirectML
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|70.76 fps|52.39 fps|38.31 fps|20.07 fps|11.85 fps
+|2x (2x_UltraCompact)|73.72 fps|55.16 fps|42.82 fps|23.07 fps|11.90 fps
+|2x (2x_SuperUltraCompact)|76.39 fps|63.37 fps|46.40 fps|27.95 fps|15.43 fps
+|4x (2x_Compact+2x_Compact)|24.55 fps|15.97 fps|13.36 fps|9.04 fps|
+|4x (2x_Compact+2x_UltraCompact)|30.86 fps|17.01 fps|14.69 fps|10.56 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|32.89 fps|18.99 fps|15.46 fps|11.76 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|34.21 fps|19.66 fps|15.63 fps|12.02 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|28.71 fps|17.78 fps|15.51 fps|11.17 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|35.38 fps|20.43 fps|12.96 fps|12.99 fps|
+
+
 ### RTX 4090 + i9-13900K ([your-eggcellency](https://github.com/your-eggcellency))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
