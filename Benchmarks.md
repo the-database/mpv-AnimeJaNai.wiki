@@ -224,6 +224,22 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_SuperUltraCompact)|103.59 fps|58.59 fps|44.57 fps|28.48 fps|
 |4x (2x_UltraCompact+2x_UltraCompact)|69.88 fps|39.64 fps|30.28 fps|20.46 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|118.46 fps|66.96 fps|51.20 fps|34.35 fps|
+
+## RTX 3090
+### RTX 3090 + i5-10600K (Alexandros)
+
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|220.83 fps|128.20 fps|89.94 fps|43.98 fps|19.48 fps
+|2x (2x_UltraCompact)|344.86 fps|198.34 fps|139.28 fps|67.75 fps|30.21 fps
+|2x (2x_SuperUltraCompact)|762.14 fps|453.02 fps|309.04 fps|148.95 fps|66.23 fps
+|4x (2x_Compact+2x_Compact)|45.48 fps|25.44 fps|20.01 fps|13.91 fps|
+|4x (2x_Compact+2x_UltraCompact)|63.66 fps|35.66 fps|26.90 fps|17.52 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|103.92 fps|59.88 fps|43.81 fps|25.81 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|125.16 fps|70.60 fps|54.67 fps|33.44 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|69.59 fps|38.77 fps|31.10 fps|20.93 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|148.91 fps|82.52 fps|61.58 fps|47.25 fps|
+
 ## RTX 3080 TI
 ### RTX 3080TI + i5 12400F + 32GB DDR4 3200MHz RAM (2 x 16GB) Singal Channel ([Natsu-raw](https://github.com/Natsu-raw))
 ||480x360|640x480|768x576|1280x720|1920x1080|
@@ -237,6 +253,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_SuperUltraCompact)|146.34 fps|85.95 fps|63.11 fps|41.50 fps|
 |4x (2x_UltraCompact+2x_UltraCompact)|84.67 fps|48.65 fps|37.35 fps|25.42 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|153.04 fps|86.63 fps|61.51 fps|43.30 fps|
+
 ## RTX 3080 
 ### RTX 3080 + i7-6700K + Num-Threads 4 + FP32 ([422415](https://github.com/422415))
 ||480x360|640x480|768x576|1280x720|1920x1080|
