@@ -294,7 +294,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|83.53 fps|48.41 fps|37.29 fps|25.00 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|197.31 fps|111.17 fps|76.90 fps|49.55 fps|
 
-### RTX 3080 12G + i5 12600k + 16GB DDR4 3600MHz RAM (2 x 8GB) ([AlteriaX](https://github.com/AlteriaX))
+### RTX 3080 12G + i5 12600k + 16GB DDR4 3600MHz RAM (2 x 8GB) ([Galahahad](https://github.com/Galahahad))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|240.89 fps|143.15 fps|101.94 fps|51.05 fps|23.06 fps
