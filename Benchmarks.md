@@ -379,6 +379,18 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|44.14 fps|25.23 fps|19.40 fps|11.77 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|133.48 fps|76.20 fps|59.18 fps|33.98 fps|
 
+### RTX 3060 + Intel 8700k
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|89.36 fps|50.53 fps|36.01 fps|17.76 fps|7.67 fps
+|2x (2x_UltraCompact)|149.25 fps|89.71 fps|57.02 fps|31.22 fps|13.78 fps
+|2x (2x_SuperUltraCompact)|420.96 fps|252.63 fps|163.89 fps|83.55 fps|39.14 fps
+|4x (2x_Compact+2x_Compact)|18.52 fps|10.50 fps|8.15 fps|5.24 fps|
+|4x (2x_Compact+2x_UltraCompact)|28.11 fps|16.10 fps|12.28 fps|7.16 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|53.24 fps|29.03 fps|21.58 fps|12.27 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|64.59 fps|37.78 fps|26.14 fps|17.55 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|32.21 fps|18.29 fps|14.46 fps|9.69 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|93.40 fps|53.51 fps|37.95 fps|27.50 fps|
 
 ### RTX 3060 + i3-10100 + 16gb ddr4 2400MHZ (2 x 8) ([waffle2022](https://github.com/waffle2022))
 ||480x360|640x480|768x576|1280x720|1920x1080|
