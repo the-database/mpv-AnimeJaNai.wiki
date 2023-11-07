@@ -9,6 +9,19 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 # Benchmark Results
 
 ##  RTX 4090
+### RTX 4090 + 7800x3D
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|484.71 fps|265.74 fps|173.29 fps|88.54 fps|39.89 fps
+|2x (2x_UltraCompact)|738.30 fps|435.68 fps|294.18 fps|147.95 fps|67.26 fps
+|2x (2x_SuperUltraCompact)|1033.64 fps|612.35 fps|422.79 fps|189.98 fps|85.97 fps
+|4x (2x_Compact+2x_Compact)|93.27 fps|53.40 fps|38.48 fps|26.96 fps|
+|4x (2x_Compact+2x_UltraCompact)|139.79 fps|79.33 fps|55.56 fps|39.00 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|168.04 fps|94.66 fps|68.25 fps|44.96 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|191.50 fps|108.75 fps|83.15 fps|53.53 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|155.31 fps|89.14 fps|68.55 fps|46.48 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|205.04 fps|114.54 fps|89.36 fps|59.42 fps|
+
 ### RTX 4090 + i9-13900K
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
