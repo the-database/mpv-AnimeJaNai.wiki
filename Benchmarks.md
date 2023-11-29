@@ -447,3 +447,18 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_SuperUltraCompact)|40.96 fps|22.93 fps|16.98 fps|10.45 fps|
 |4x (2x_UltraCompact+2x_UltraCompact)|19.86 fps|11.16 fps|8.66 fps|5.79 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|55.49 fps|31.25 fps|24.04 fps|16.31 fps|
+
+##  RTX 2080
+### RTX 2080 + Intel i7 9700k (Trnkers)
+
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|130.21 fps|75.83 fps|53.20 fps|25.93 fps|11.58 fps
+|2x (2x_UltraCompact)|244.37 fps|141.19 fps|97.41 fps|48.36 fps|21.50 fps
+|2x (2x_SuperUltraCompact)|719.99 fps|337.46 fps|287.62 fps|147.99 fps|67.17 fps
+|4x (2x_Compact+2x_Compact)|27.15 fps|15.46 fps|11.49 fps|8.11 fps|
+|4x (2x_Compact+2x_UltraCompact)|42.92 fps|24.47 fps|18.10 fps|11.72 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|77.61 fps|45.29 fps|32.73 fps|18.74 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|109.22 fps|62.89 fps|46.26 fps|28.13 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|50.64 fps|28.81 fps|21.59 fps|14.86 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|145.41 fps|74.06 fps|66.80 fps|46.43 fps|
