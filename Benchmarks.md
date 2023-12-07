@@ -377,6 +377,19 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|55.85 fps|32.18 fps|23.96 fps|16.28 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|120.56 fps|73.30 fps|54.45 fps|37.07 fps|
 
+### RTX 3070 + Intel Core i9-10850K ([TheAlpha31](https://github.com/TheAlpha31))
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|136.80 fps|78.98 fps|56.11 fps|28.08 fps|13.48 fps
+|2x (2x_UltraCompact)|234.61 fps|135.76 fps|96.44 fps|47.90 fps|22.87 fps
+|2x (2x_SuperUltraCompact)|410.75 fps|240.76 fps|170.69 fps|82.14 fps|38.00 fps
+|4x (2x_Compact+2x_Compact)|29.71 fps|17.14 fps|13.22 fps|9.15 fps|
+|4x (2x_Compact+2x_UltraCompact)|45.62 fps|25.68 fps|19.40 fps|12.61 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|63.63 fps|36.12 fps|26.68 fps|16.06 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|75.94 fps|43.68 fps|33.67 fps|20.94 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|49.98 fps|28.98 fps|23.02 fps|15.41 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|87.95 fps|50.72 fps|39.23 fps|25.89 fps|
+
 ## RTX 3060TI (GDDR6)
 ### RTX 3060TI + Ryzen 7600X ([2ji3150](https://github.com/2ji3150))
 ||480x360|640x480|768x576|1280x720|1920x1080|
