@@ -475,6 +475,22 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|19.86 fps|11.16 fps|8.66 fps|5.79 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|55.49 fps|31.25 fps|24.04 fps|16.31 fps|
 
+##  RTX 2080 Ti
+### RTX 2080 Ti + Ryzen 3950X + 32GB 3900MHz (CPU + GPU + RAM OC) ([matikow2](https://github.com/matikow2))
+
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|212.70 fps|122.94 fps|86.09 fps|42.07 fps|18.71 fps
+|2x (2x_UltraCompact)|388.30 fps|225.93 fps|159.34 fps|77.43 fps|34.63 fps
+|2x (2x_SuperUltraCompact)|902.74 fps|559.53 fps|409.15 fps|196.71 fps|97.86 fps
+|4x (2x_Compact+2x_Compact)|43.37 fps|24.61 fps|19.34 fps|12.91 fps|
+|4x (2x_Compact+2x_UltraCompact)|69.00 fps|38.08 fps|28.17 fps|17.75 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|121.81 fps|65.95 fps|46.92 fps|26.79 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|153.94 fps|88.77 fps|67.13 fps|39.86 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|75.22 fps|43.26 fps|33.62 fps|22.63 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|185.75 fps|110.17 fps|70.13 fps|58.49 fps|
+
+
 ##  RTX 2080
 ### RTX 2080 + Intel i7 9700k (Trnkers)
 
