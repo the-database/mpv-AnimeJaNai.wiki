@@ -476,7 +476,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|55.49 fps|31.25 fps|24.04 fps|16.31 fps|
 
 ##  RTX 2080 Ti
-### RTX 2080 Ti + Ryzen 3950X + 32GB 3900MHz (CPU + GPU + RAM OC) ([matikow2](https://github.com/matikow2))
+### RTX 2080 Ti + Ryzen 3950X + 32GB DDR4 3900MHz RAM (CPU + GPU + RAM OC) ([matikow2](https://github.com/matikow2))
 
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
