@@ -239,6 +239,19 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|72.80 fps|41.45 fps|31.83 fps|21.49 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|198.61 fps|111.73 fps|84.28 fps|56.58 fps|
 
+### RTX 4070 + Ryzen 7600X + DDR5 4800 32GB [16GB x2] ([2ji3150](https://github.com/2ji3150))
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|194.74 fps|113.00 fps|79.40 fps|38.89 fps|17.38 fps
+|2x (2x_UltraCompact)|352.50 fps|203.11 fps|143.33 fps|70.17 fps|31.27 fps
+|2x (2x_SuperUltraCompact)|1039.98 fps|567.59 fps|381.56 fps|182.20 fps|81.67 fps
+|4x (2x_Compact+2x_Compact)|40.91 fps|23.08 fps|17.77 fps|12.06 fps|
+|4x (2x_Compact+2x_UltraCompact)|63.83 fps|35.94 fps|27.25 fps|17.39 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|111.77 fps|62.60 fps|46.39 fps|26.60 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|145.57 fps|82.61 fps|62.32 fps|38.14 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|73.43 fps|41.79 fps|32.09 fps|21.67 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|199.02 fps|112.66 fps|81.71 fps|56.47 fps|
+
 ### 4070 + i5-12400F (Aqua)
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
