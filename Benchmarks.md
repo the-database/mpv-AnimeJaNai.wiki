@@ -226,18 +226,18 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 
 ## RTX 4070
 
-### RTX 4070 + Ryzen 7600X ([2ji3150](https://github.com/2ji3150))
+### RTX 4070 + Ryzen 7600X + DDR5 6000 32GB [16GB x2] ([2ji3150](https://github.com/2ji3150))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
-|2x (2x_Compact)|194.04 fps|111.71 fps|78.88 fps|38.56 fps|17.25 fps
-|2x (2x_UltraCompact)|350.76 fps|201.60 fps|142.43 fps|69.68 fps|31.06 fps
-|2x (2x_SuperUltraCompact)|1051.49 fps|580.64 fps|389.00 fps|183.46 fps|81.71 fps
-|4x (2x_Compact+2x_Compact)|40.65 fps|22.92 fps|17.61 fps|11.95 fps|
-|4x (2x_Compact+2x_UltraCompact)|63.69 fps|35.79 fps|27.00 fps|17.24 fps|
-|4x (2x_Compact+2x_SuperUltraCompact)|112.22 fps|63.21 fps|45.83 fps|26.36 fps|
-|4x (2x_UltraCompact+2x_SuperUltraCompact)|143.71 fps|81.86 fps|61.75 fps|37.85 fps|
-|4x (2x_UltraCompact+2x_UltraCompact)|72.80 fps|41.45 fps|31.83 fps|21.49 fps|
-|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|198.61 fps|111.73 fps|84.28 fps|56.58 fps|
+|2x (2x_Compact)|194.89 fps|112.17 fps|79.48 fps|38.79 fps|17.37 fps
+|2x (2x_UltraCompact)|351.15 fps|203.09 fps|142.99 fps|70.19 fps|31.31 fps
+|2x (2x_SuperUltraCompact)|1029.08 fps|578.28 fps|390.38 fps|184.16 fps|82.33 fps
+|4x (2x_Compact+2x_Compact)|40.88 fps|23.03 fps|17.78 fps|12.01 fps|
+|4x (2x_Compact+2x_UltraCompact)|64.34 fps|35.93 fps|27.24 fps|17.33 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|113.40 fps|62.65 fps|46.30 fps|26.62 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|145.68 fps|82.88 fps|62.46 fps|38.19 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|73.29 fps|41.88 fps|32.11 fps|21.65 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|199.30 fps|111.97 fps|84.69 fps|57.09 fps|
 
 ### RTX 4070 + Ryzen 7600X + DDR5 4800 32GB [16GB x2] ([2ji3150](https://github.com/2ji3150))
 ||480x360|640x480|768x576|1280x720|1920x1080|
