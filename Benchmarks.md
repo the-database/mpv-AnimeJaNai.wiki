@@ -211,6 +211,19 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|308.08 fps|174.35 fps|119.94 fps|85.43 fps|
 
 ## RTX 4070 Ti
+### RTX 4070 TI (OC) + Ryzen 7 5800X3D (4.45 Ghz) + DDR4 64 GB 3466 Mhz [Bradjy]
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|243.36 fps|127.73 fps|93.65 fps|44.81 fps|20.03 fps|
+|2x (2x_UltraCompact)|426.74 fps|230.40 fps|165.69 fps|80.44 fps|35.88 fps|
+|2x (2x_SuperUltraCompact)|1000.54 fps|578.72 fps|413.83 fps|175.42 fps|79.70 fps|
+|4x (2x_Compact+2x_Compact)|48.61 fps|27.25 fps|20.46 fps|13.27 fps|
+|4x (2x_Compact+2x_UltraCompact)|74.98 fps|41.57 fps|31.55 fps|19.82 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|123.06 fps|67.31 fps|50.27 fps|28.83 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|155.62 fps|85.40 fps|65.57 fps|39.39 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|85.88 fps|47.41 fps|37.21 fps|24.16 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|194.41 fps|109.12 fps|85.32 fps|52.93 fps|
+
 ### RTX 4070 TI + Ryzen 5 5600G ([animeojisan](https://github.com/animeojisan))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
