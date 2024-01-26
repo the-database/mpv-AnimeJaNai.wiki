@@ -541,7 +541,7 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|118.80 fps|65.62 fps|50.30 fps|34.95 fps|
 
 ##  RTX 3050
-### RTX 3050 8GB + Ryzen 5 5500 + 16GB DDR4 RAM (topraccio)
+### RTX 3050 8GB + Ryzen 5 5500 + 16GB DDR4 RAM ([toprak](https://github.com/toprak))
 
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
