@@ -331,6 +331,19 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|50.06 fps|29.42 fps|23.08 fps|14.14 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|138.19 fps|77.91 fps|54.88 fps|34.58 fps|
 
+### RTX 4060 Ti 16 GB + i9-11900K (anon)
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|123.66 fps|76.55 fps|52.85 fps|24.61 fps|11.33 fps
+|2x (2x_UltraCompact)|239.68 fps|136.56 fps|93.42 fps|45.71 fps|20.17 fps
+|2x (2x_SuperUltraCompact)|687.16 fps|346.32 fps|216.33 fps|100.56 fps|45.18 fps
+|4x (2x_Compact+2x_Compact)|25.82 fps|15.60 fps|11.31 fps|7.32 fps|
+|4x (2x_Compact+2x_UltraCompact)|39.94 fps|24.00 fps|17.66 fps|9.91 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|66.75 fps|37.15 fps|26.36 fps|16.19 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|88.45 fps|50.13 fps|36.24 fps|20.89 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|45.25 fps|27.55 fps|20.46 fps|13.53 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|117.62 fps|62.63 fps|45.77 fps|31.99 fps|
+
 
 ## RTX 3090
 ### RTX 3090 + i5-10600K (Alexandros)
