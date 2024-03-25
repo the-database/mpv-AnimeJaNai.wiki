@@ -345,8 +345,20 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|114.84 fps|64.58 fps|47.89 fps|31.86 fps|
 
 ## RTX 3090
-### RTX 3090 + i5-10600K (Alexandros)
+### RTX 3090 + 2700x (falaay)
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|223.53 fps|133.78 fps|96.09 fps|48.02 fps|21.77 fps
+|2x (2x_UltraCompact)|360.01 fps|237.23 fps|168.04 fps|68.29 fps|34.70 fps
+|2x (2x_SuperUltraCompact)|365.27 fps|243.29 fps|171.21 fps|72.50 fps|34.62 fps
+|4x (2x_Compact+2x_Compact)|49.55 fps|28.58 fps|22.07 fps|15.02 fps|
+|4x (2x_Compact+2x_UltraCompact)|77.32 fps|44.70 fps|33.96 fps|21.86 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|99.90 fps|54.13 fps|37.89 fps|25.31 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|101.93 fps|55.11 fps|38.72 fps|25.93 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|84.12 fps|45.97 fps|34.18 fps|25.07 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|103.17 fps|54.93 fps|38.73 fps|26.41 fps|
 
+### RTX 3090 + i5-10600K (Alexandros)
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|220.83 fps|128.20 fps|89.94 fps|43.98 fps|19.48 fps
