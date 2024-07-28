@@ -141,6 +141,20 @@ To generate benchmarks for your hardware, simply run the `animejanai_v2_benchmar
 |4x (2x_UltraCompact+2x_UltraCompact)|162.68 fps|93.60 fps|71.54 fps|48.40 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|365.18 fps|195.49 fps|142.42 fps|104.23 fps|
 
+### RTX 4090 + i9-12900K v3.0.1 build
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|456.60 fps|265.89 fps|166.16 fps|82.35 fps|36.97 fps
+|2x (2x_UltraCompact)|740.68 fps|434.57 fps|277.12 fps|137.01 fps|61.60 fps
+|2x (2x_SuperUltraCompact)|1416.15 fps|851.65 fps|587.62 fps|278.40 fps|121.59 fps
+|4x (2x_Compact+2x_Compact)|87.66 fps|50.30 fps|37.82 fps|25.66 fps|
+|4x (2x_Compact+2x_UltraCompact)|130.11 fps|74.72 fps|54.82 fps|35.62 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|220.70 fps|117.44 fps|83.11 fps|50.62 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|265.10 fps|142.12 fps|103.67 fps|65.13 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|145.98 fps|83.82 fps|63.30 fps|42.67 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|309.19 fps|167.04 fps|111.88 fps|85.87 fps|
+
+
 ### RTX 4090 + Ryzen 5900x
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
