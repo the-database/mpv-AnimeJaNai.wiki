@@ -1,7 +1,8 @@
 mpv-upscale-2x_animejanai is configured to use TensorRT by default for optimal performance, but TensorRT requires an NVIDIA GPU. Users with AMD or Intel Arc GPUs can use DirectML instead by following these steps: 
 
-1. Extract `mpv-upscale-2x_animejanai-full-package-3.0.1.7z` wherever you wish to run the program from.
-2. In the `mpv-upscale-2x_animejanai-v3.0.1` folder, launch `mpvnet.exe`.
+1. Download the [latest release](https://github.com/the-database/mpv-upscale-2x_animejanai/releases/latest) if you haven't already. 
+1. Extract `mpv-upscale-2x_animejanai-full-package-3.1.0.7z` wherever you wish to run the program from.
+2. In the `mpv-upscale-2x_animejanai-v3.1.0` folder, launch `mpvnet.exe`.
 3. From the mpv.net window, press `ctrl+E` to launch AnimeJaNaiConfEditor. 
 4. Choose the Global Settings tab on the top left, and then change the Upscaling Backend from TensorRT to DirectML.
 ![image](https://github.com/user-attachments/assets/b9563a29-9c49-4b6f-a643-a7ae91ec312f)
