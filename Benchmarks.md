@@ -248,6 +248,20 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 |4x (2x_UltraCompact+2x_UltraCompact)|48.27 fps|32.02 fps|26.21 fps|21.01 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|49.37 fps|36.42 fps|30.38 fps|23.10 fps|
 
+## RTX 4080 Super
+### RTX 4080s + 7800x3D Default settings
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|344.05 fps|188.20 fps|127.98 fps|63.29 fps|28.26 fps
+|2x (2x_UltraCompact)|601.29 fps|331.92 fps|225.71 fps|111.43 fps|49.60 fps
+|2x (2x_SuperUltraCompact)|1307.96 fps|819.30 fps|578.00 fps|253.84 fps|112.08 fps
+|4x (2x_Compact+2x_Compact)|67.21 fps|37.98 fps|29.17 fps|19.50 fps|
+|4x (2x_Compact+2x_UltraCompact)|103.35 fps|57.95 fps|43.84 fps|27.85 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|182.75 fps|95.84 fps|70.34 fps|40.93 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|233.94 fps|121.79 fps|90.94 fps|56.75 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|118.50 fps|66.93 fps|51.33 fps|34.42 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|293.20 fps|154.73 fps|104.10 fps|77.79 fps|
+
 
 ## RTX 4080
 ### 7950x(No PBO) + 5600Mhz DDR5(2x) + RTX4080 ([hooke007](https://github.com/hooke007))
