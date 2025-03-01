@@ -8,19 +8,22 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 
 # Benchmark Results
 
-##  RTX 4090
-### RTX 4090 + i9-13900K + v2 build + v3 fp32 models ([422415](https://github.com/422415))
+## RTX 5090
+### RTX 5090 + i9-12900K + v3.2.0 build (the-database)
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
-|2x (2x_Compact)|374.30 fps|226.11 fps|150.72 fps|75.09 fps|33.08 fps
-|2x (2x_UltraCompact)|583.54 fps|336.74 fps|235.35 fps|111.95 fps|51.86 fps
-|2x (2x_SuperUltraCompact)|990.09 fps|583.82 fps|417.21 fps|191.16 fps|83.35 fps
-|4x (2x_Compact+2x_Compact)|77.01 fps|43.61 fps|33.76 fps|23.42 fps|
-|4x (2x_Compact+2x_UltraCompact)|107.22 fps|61.91 fps|47.29 fps|30.03 fps|
-|4x (2x_Compact+2x_SuperUltraCompact)|159.67 fps|87.40 fps|65.33 fps|39.19 fps|
-|4x (2x_UltraCompact+2x_SuperUltraCompact)|186.70 fps|99.60 fps|76.74 fps|48.96 fps|
-|4x (2x_UltraCompact+2x_UltraCompact)|118.13 fps|68.60 fps|53.71 fps|35.59 fps|
-|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|206.75 fps|113.10 fps|87.92 fps|56.49 fps|
+|2x (2x_Compact)|706.43 fps|420.06 fps|283.19 fps|133.69 fps|59.71 fps
+|2x (2x_UltraCompact)|1215.53 fps|735.72 fps|507.85 fps|243.66 fps|109.69 fps
+|2x (2x_SuperUltraCompact)|1580.22 fps|919.84 fps|648.49 fps|303.36 fps|131.31 fps
+|4x (2x_Compact+2x_Compact)|141.35 fps|81.63 fps|62.13 fps|41.40 fps|
+|4x (2x_Compact+2x_UltraCompact)|221.21 fps|129.24 fps|96.78 fps|60.72 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|350.39 fps|199.54 fps|132.38 fps|82.43 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|378.47 fps|214.96 fps|144.67 fps|95.68 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|242.95 fps|142.43 fps|110.95 fps|76.32 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|385.55 fps|220.90 fps|150.85 fps|100.59 fps|
+
+
+##  RTX 4090
 
 ### RTX 4090 + i9-13900K + v2 build + v3 fp16 models ([422415](https://github.com/422415))
 ||480x360|640x480|768x576|1280x720|1920x1080|
@@ -47,6 +50,19 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 |4x (2x_UltraCompact+2x_SuperUltraCompact)|260.14 fps|139.62 fps|96.96 fps|66.29 fps|
 |4x (2x_UltraCompact+2x_UltraCompact)|148.89 fps|85.38 fps|58.73 fps|42.90 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|308.45 fps|154.79 fps|121.74 fps|86.43 fps|
+
+### RTX 4090 + i9-13900K + v2 build + v3 fp32 models ([422415](https://github.com/422415))
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|374.30 fps|226.11 fps|150.72 fps|75.09 fps|33.08 fps
+|2x (2x_UltraCompact)|583.54 fps|336.74 fps|235.35 fps|111.95 fps|51.86 fps
+|2x (2x_SuperUltraCompact)|990.09 fps|583.82 fps|417.21 fps|191.16 fps|83.35 fps
+|4x (2x_Compact+2x_Compact)|77.01 fps|43.61 fps|33.76 fps|23.42 fps|
+|4x (2x_Compact+2x_UltraCompact)|107.22 fps|61.91 fps|47.29 fps|30.03 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|159.67 fps|87.40 fps|65.33 fps|39.19 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|186.70 fps|99.60 fps|76.74 fps|48.96 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|118.13 fps|68.60 fps|53.71 fps|35.59 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|206.75 fps|113.10 fps|87.92 fps|56.49 fps|
 
 ### RTX 4090 + 7800x3D
 ||480x360|640x480|768x576|1280x720|1920x1080|
