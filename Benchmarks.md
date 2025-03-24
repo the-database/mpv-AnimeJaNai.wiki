@@ -35,7 +35,7 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 |4x (2x_UltraCompact+2x_UltraCompact)|243.96 fps|140.14 fps|105.24 fps|72.62 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|453.16 fps|256.69 fps|165.90 fps|116.90 fps|
 
-## RTX 5090
+## RTX 5070ti
 ### RTX 5070ti + 9800x3D + v3.2.0 build
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
