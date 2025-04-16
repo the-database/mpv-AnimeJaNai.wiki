@@ -695,7 +695,7 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 
 # Benchmark Results - AMD GPU
 ## RX 9070 XT
-### RX 9070 XT Ti + Ryzen 9800X3D + 32GB DDR5 6000MHz RAM + v3.2.0 build + DirectML ([2ji3150](https://github.com/[2ji3150](https://github.com/2ji3150)))
+### RX 9070 XT Ti + Ryzen 9800X3D + 32GB DDR5 6000MHz RAM + v3.2.0 build + DirectML fp32 ([2ji3150](https://github.com/2ji3150)))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|326.57 fps|170.56 fps|119.47 fps|51.89 fps|22.01 fps
@@ -708,3 +708,15 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 |4x (2x_UltraCompact+2x_UltraCompact)|87.59 fps|45.42 fps|33.79 fps|23.45 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|168.92 fps|87.44 fps|63.28 fps|45.53 fps|
 
+### RX 9070 XT Ti + Ryzen 9800X3D + 32GB DDR5 6000MHz RAM + v3.2.0 build + DirectML fp16 ([2ji3150](https://github.com/2ji3150)))
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|350.31 fps|197.61 fps|132.44 fps|58.15 fps|24.66 fps
+|2x (2x_UltraCompact)|594.37 fps|305.95 fps|216.39 fps|95.76 fps|40.71 fps
+|2x (2x_SuperUltraCompact)|1085.87 fps|589.53 fps|418.41 fps|188.91 fps|77.94 fps
+|4x (2x_Compact+2x_Compact)|58.05 fps|35.33 fps|26.50 fps|17.30 fps|
+|4x (2x_Compact+2x_UltraCompact)|110.66 fps|52.11 fps|43.69 fps|25.73 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|171.22 fps|107.55 fps|69.56 fps|35.95 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|230.56 fps|128.41 fps|98.39 fps|57.21 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|101.06 fps|53.51 fps|43.60 fps|28.66 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|255.63 fps|132.37 fps|98.74 fps|68.17 fps|
