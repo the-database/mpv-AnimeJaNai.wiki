@@ -6,7 +6,7 @@ This page includes benchmarks for various hardware configurations tested against
 
 To generate benchmarks for your hardware, first ensure that you are running the latest `v3.1.0` release. Then launch `mpvnet.exe`, press `ctrl+E` to launch AnimeJaNaiConfEditor, and press the Run Benchmarks button on the bottom left of the window. After running benchmarks for several minutes, a `benchmark.txt` file will be saved at `mpv-upscale-2x_animejanai-v3.1.0\animejanai\benchmark.txt`. This contains the benchmark results in a table in markdown format which can be pasted directly to this wiki. If you have hardware which has not been benchmarked on this wiki and you would like to contribute, feel free to run a benchmark and paste your benchmark results to this wiki. Please include the GPU and CPU which were used in your benchmarks. 
 
-# Benchmark Results
+# Benchmark Results - Nvidia GPU
 
 ## RTX 5090
 ### RTX 5090 + i9-12900K + v3.2.0 build (the-database)
@@ -662,7 +662,7 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 |4x (2x_UltraCompact+2x_UltraCompact)|19.86 fps|11.16 fps|8.66 fps|5.79 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|55.49 fps|31.25 fps|24.04 fps|16.31 fps|
 
-##  RTX 2080 Ti
+## RTX 2080 Ti
 ### RTX 2080 Ti + Ryzen 3950X + 32GB DDR4 3900MHz RAM (CPU + GPU + RAM OC) ([matikow2](https://github.com/matikow2))
 
 ||480x360|640x480|768x576|1280x720|1920x1080|
@@ -692,3 +692,19 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 |4x (2x_UltraCompact+2x_SuperUltraCompact)|109.22 fps|62.89 fps|46.26 fps|28.13 fps|
 |4x (2x_UltraCompact+2x_UltraCompact)|50.64 fps|28.81 fps|21.59 fps|14.86 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|145.41 fps|74.06 fps|66.80 fps|46.43 fps|
+
+# Benchmark Results - AMD GPU
+## RX 9070 XT
+### RX 9070 XT Ti + Ryzen 9800X3D + 32GB DDR5 6000MHz RAM ([2ji3150](https://github.com/[2ji3150](https://github.com/2ji3150)))
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|326.57 fps|170.56 fps|119.47 fps|51.89 fps|22.01 fps
+|2x (2x_UltraCompact)|479.77 fps|261.37 fps|178.37 fps|80.22 fps|34.32 fps
+|2x (2x_SuperUltraCompact)|784.02 fps|440.96 fps|301.40 fps|138.88 fps|58.77 fps
+|4x (2x_Compact+2x_Compact)|57.81 fps|30.46 fps|23.15 fps|15.28 fps|
+|4x (2x_Compact+2x_UltraCompact)|83.46 fps|41.05 fps|33.86 fps|24.10 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|175.87 fps|95.11 fps|68.23 fps|29.96 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|177.83 fps|89.99 fps|59.98 fps|48.47 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|87.59 fps|45.42 fps|33.79 fps|23.45 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|168.92 fps|87.44 fps|63.28 fps|45.53 fps|
+
