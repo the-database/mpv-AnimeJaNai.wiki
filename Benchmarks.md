@@ -695,7 +695,7 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 
 # Benchmark Results - AMD GPU
 ## RX 9070 XT
-### RX 9070 XT Ti + Ryzen 9800X3D + 32GB DDR5 6000MHz RAM ([2ji3150](https://github.com/[2ji3150](https://github.com/2ji3150)))
+### RX 9070 XT Ti + Ryzen 9800X3D + 32GB DDR5 6000MHz RAM + v3.2.0 build + DirectML ([2ji3150](https://github.com/[2ji3150](https://github.com/2ji3150)))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|326.57 fps|170.56 fps|119.47 fps|51.89 fps|22.01 fps
