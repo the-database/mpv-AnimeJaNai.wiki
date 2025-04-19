@@ -35,7 +35,7 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 |4x (2x_UltraCompact+2x_UltraCompact)|243.96 fps|140.14 fps|105.24 fps|72.62 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|453.16 fps|256.69 fps|165.90 fps|116.90 fps|
 
-## RTX 5070ti
+## RTX 5070 Ti
 ### RTX 5070ti + 9800x3D + v3.2.0 build
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
@@ -48,6 +48,24 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 |4x (2x_UltraCompact+2x_SuperUltraCompact)|214.18 fps|121.06 fps|91.13 fps|55.58 fps|
 |4x (2x_UltraCompact+2x_UltraCompact)|106.27 fps|60.06 fps|46.33 fps|30.91 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|283.35 fps|164.84 fps|126.62 fps|83.97 fps|
+
+## RTX 5060 TI
+### RTX 5060 TI 16GB + Ryzen 7 5800X3D 4.45Ghz + 64GB DDR4 3600Mhz + v3.2.0 build [Bradjy]
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|183.00 fps|97.87 fps|67.73 fps|33.13 fps|14.60 fps
+|2x (2x_UltraCompact)|337.87 fps|184.13 fps|127.64 fps|61.03 fps|27.58 fps
+|2x (2x_SuperUltraCompact)|783.14 fps|474.83 fps|293.58 fps|154.94 fps|71.28 fps
+|4x (2x_Compact+2x_Compact)|35.05 fps|19.69 fps|15.41 fps|10.18 fps|
+|4x (2x_Compact+2x_UltraCompact)|56.68 fps|31.39 fps|22.81 fps|14.75 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|97.83 fps|54.75 fps|39.57 fps|22.31 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|129.06 fps|73.21 fps|55.15 fps|32.62 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|64.42 fps|36.46 fps|28.03 fps|18.77 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|159.16 fps|94.84 fps|74.10 fps|49.58 fps|
+
+### Just a heads up
+**I wouldn't really trust this GPU with anything, since it kept giving me black screens during the benchmark. Whenever it goes to or near 100% usage it either lags, black screens or straight up crashes. I'm not sure if it's the drivers, the GPU model I got(MSI Ventus 2x OC Plus) or just the 5060 TI in general. Your mileage may vary.**
+
 
 ##  RTX 4090
 
