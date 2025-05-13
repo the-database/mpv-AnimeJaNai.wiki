@@ -611,6 +611,19 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 |4x (2x_UltraCompact+2x_UltraCompact)|44.14 fps|25.23 fps|19.40 fps|11.77 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|133.48 fps|76.20 fps|59.18 fps|33.98 fps|
 
+### RTX 3060 12GB + intel 13400F + 32GB DDR4 3200Mhz Ram (2x16GB)
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|104.04 fps|61.13 fps|43.44 fps|21.41 fps|9.62 fps
+|2x (2x_UltraCompact)|189.66 fps|111.55 fps|79.27 fps|39.05 fps|17.52 fps
+|2x (2x_SuperUltraCompact)|510.41 fps|299.79 fps|214.32 fps|105.31 fps|47.14 fps
+|4x (2x_Compact+2x_Compact)|22.48 fps|12.82 fps|9.85 fps|6.65 fps|
+|4x (2x_Compact+2x_UltraCompact)|34.91 fps|20.00 fps|15.19 fps|9.68 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|60.88 fps|34.80 fps|25.91 fps|14.82 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|82.27 fps|46.80 fps|35.37 fps|21.48 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|41.12 fps|23.32 fps|17.95 fps|12.15 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|111.01 fps|63.56 fps|49.14 fps|33.01 fps|
+
 ### RTX 3060 + Intel 8700k
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
