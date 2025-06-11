@@ -35,6 +35,20 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 |4x (2x_UltraCompact+2x_UltraCompact)|243.96 fps|140.14 fps|105.24 fps|72.62 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|453.16 fps|256.69 fps|165.90 fps|116.90 fps|
 
+## RTX 5080
+### RTX 5080 + i5-13600K + v3.2.0 build
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|420.26 fps|236.68 fps|161.35 fps|75.65 fps|34.55 fps
+|2x (2x_UltraCompact)|721.67 fps|402.70 fps|261.73 fps|128.80 fps|58.81 fps
+|2x (2x_SuperUltraCompact)|1207.57 fps|595.91 fps|485.89 fps|235.11 fps|91.06 fps
+|4x (2x_Compact+2x_Compact)|83.59 fps|47.67 fps|35.97 fps|24.55 fps|
+|4x (2x_Compact+2x_UltraCompact)|127.62 fps|72.80 fps|54.63 fps|34.24 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|223.99 fps|120.52 fps|81.29 fps|46.99 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|264.61 fps|148.93 fps|103.67 fps|63.26 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|147.09 fps|83.57 fps|64.18 fps|40.65 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|284.43 fps|156.14 fps|110.81 fps|70.80 fps|
+
 ## RTX 5070 Ti
 ### RTX 5070ti + 9800x3D + v3.2.0 build
 ||480x360|640x480|768x576|1280x720|1920x1080|
