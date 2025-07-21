@@ -4,7 +4,7 @@ This page includes benchmarks for various hardware configurations tested against
 
 # Running Benchmarks
 
-To generate benchmarks for your hardware, first ensure that you are running the latest `v3.1.0` release. Then launch `mpvnet.exe`, press `ctrl+E` to launch AnimeJaNaiConfEditor, and press the Run Benchmarks button on the bottom left of the window. After running benchmarks for several minutes, a `benchmark.txt` file will be saved at `mpv-upscale-2x_animejanai-v3.1.0\animejanai\benchmark.txt`. This contains the benchmark results in a table in markdown format which can be pasted directly to this wiki. If you have hardware which has not been benchmarked on this wiki and you would like to contribute, feel free to run a benchmark and paste your benchmark results to this wiki. Please include the GPU and CPU which were used in your benchmarks. 
+To generate benchmarks for your hardware, first ensure that you are running the latest `v3.2.0` release. Then launch `mpvnet.exe`, press `ctrl+E` to launch AnimeJaNaiConfEditor, and press the Run Benchmarks button on the bottom left of the window. After running benchmarks for several minutes, a `benchmark.txt` file will be saved at `mpv-upscale-2x_animejanai-v3.2.0\animejanai\benchmark.txt`. This contains the benchmark results in a table in markdown format which can be pasted directly to this wiki. If you have hardware which has not been benchmarked on this wiki and you would like to contribute, feel free to run a benchmark and paste your benchmark results to this wiki. Please include the GPU and CPU which were used in your benchmarks. 
 
 # Benchmark Results - Nvidia GPU
 
@@ -36,6 +36,20 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|453.16 fps|256.69 fps|165.90 fps|116.90 fps|
 
 ## RTX 5080
+
+### RTX 5080 + 9900X3D + v3.2.0 build
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|424.23 fps|240.33 fps|164.18 fps|80.43 fps|35.75 fps
+|2x (2x_UltraCompact)|765.83 fps|428.26 fps|289.98 fps|142.85 fps|63.77 fps
+|2x (2x_SuperUltraCompact)|1651.02 fps|904.74 fps|667.47 fps|323.40 fps|141.63 fps
+|4x (2x_Compact+2x_Compact)|85.47 fps|48.48 fps|37.59 fps|24.85 fps|
+|4x (2x_Compact+2x_UltraCompact)|131.68 fps|74.23 fps|57.19 fps|35.64 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|239.09 fps|130.81 fps|96.69 fps|54.71 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|313.22 fps|171.75 fps|127.75 fps|76.71 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|152.77 fps|86.49 fps|66.35 fps|44.46 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|387.07 fps|215.64 fps|148.71 fps|100.37 fps|
+
 ### RTX 5080 + i5-13600K + v3.2.0 build
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
