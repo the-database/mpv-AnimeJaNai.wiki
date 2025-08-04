@@ -77,6 +77,19 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 |4x (2x_UltraCompact+2x_UltraCompact)|106.27 fps|60.06 fps|46.33 fps|30.91 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|283.35 fps|164.84 fps|126.62 fps|83.97 fps|
 
+### RTX 5070ti + Intel I5-11400
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|273.20 fps|154.72 fps|109.57 fps|54.09 fps|24.16 fps
+|2x (2x_UltraCompact)|476.67 fps|266.76 fps|189.30 fps|93.68 fps|42.20 fps
+|2x (2x_SuperUltraCompact)|932.39 fps|502.17 fps|362.44 fps|172.90 fps|81.12 fps
+|4x (2x_Compact+2x_Compact)|56.78 fps|32.13 fps|24.80 fps|16.70 fps|
+|4x (2x_Compact+2x_UltraCompact)|86.74 fps|49.25 fps|37.56 fps|24.02 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|147.12 fps|83.69 fps|61.89 fps|36.01 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|186.72 fps|107.94 fps|79.60 fps|49.01 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|99.77 fps|56.98 fps|44.08 fps|29.69 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|213.68 fps|122.52 fps|86.05 fps|59.50 fps|
+
 ## RTX 5060 TI
 ### RTX 5060 TI 16GB + Ryzen 7 5800X3D 4.45Ghz + 64GB DDR4 3600Mhz + v3.2.0 build [Bradjy]
 ||480x360|640x480|768x576|1280x720|1920x1080|
