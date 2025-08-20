@@ -37,20 +37,33 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 
 ## RTX 5080
 
+### RTX 5080 OC (C+550MHz | M+1999MHz @ 890mV) + 9900X3D + v3.2.0 build
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|419.52 fps|240.26 fps|164.14 fps|79.90 fps|36.09 fps
+|2x (2x_UltraCompact)|766.31 fps|428.89 fps|290.66 fps|143.07 fps|63.99 fps
+|2x (2x_SuperUltraCompact)|1594.83 fps|888.36 fps|646.34 fps|336.24 fps|145.06 fps
+|4x (2x_Compact+2x_Compact)|85.09 fps|48.67 fps|37.56 fps|24.95 fps|
+|4x (2x_Compact+2x_UltraCompact)|131.05 fps|74.86 fps|57.09 fps|35.92 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|241.75 fps|130.30 fps|96.64 fps|54.92 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|318.81 fps|171.16 fps|127.41 fps|76.83 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|151.68 fps|86.43 fps|66.32 fps|44.46 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|381.14 fps|216.44 fps|151.09 fps|103.14 fps|
+
 ### RTX 5080 + 9900X3D + v3.2.0 build
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
-|2x (2x_Compact)|424.23 fps|240.33 fps|164.18 fps|80.43 fps|35.75 fps
-|2x (2x_UltraCompact)|765.83 fps|428.26 fps|289.98 fps|142.85 fps|63.77 fps
-|2x (2x_SuperUltraCompact)|1651.02 fps|904.74 fps|667.47 fps|323.40 fps|141.63 fps
-|4x (2x_Compact+2x_Compact)|85.47 fps|48.48 fps|37.59 fps|24.85 fps|
-|4x (2x_Compact+2x_UltraCompact)|131.68 fps|74.23 fps|57.19 fps|35.64 fps|
-|4x (2x_Compact+2x_SuperUltraCompact)|239.09 fps|130.81 fps|96.69 fps|54.71 fps|
-|4x (2x_UltraCompact+2x_SuperUltraCompact)|313.22 fps|171.75 fps|127.75 fps|76.71 fps|
-|4x (2x_UltraCompact+2x_UltraCompact)|152.77 fps|86.49 fps|66.35 fps|44.46 fps|
-|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|387.07 fps|215.64 fps|148.71 fps|100.37 fps|
+|2x (2x_Compact)|377.07 fps|215.99 fps|141.30 fps|73.13 fps|32.94 fps
+|2x (2x_UltraCompact)|731.98 fps|383.82 fps|260.92 fps|131.00 fps|58.81 fps
+|2x (2x_SuperUltraCompact)|1655.89 fps|819.41 fps|603.67 fps|317.69 fps|137.74 fps
+|4x (2x_Compact+2x_Compact)|77.22 fps|42.81 fps|33.84 fps|22.74 fps|
+|4x (2x_Compact+2x_UltraCompact)|121.43 fps|66.56 fps|51.62 fps|32.83 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|217.33 fps|117.46 fps|81.21 fps|49.15 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|300.39 fps|155.60 fps|115.88 fps|70.89 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|140.81 fps|79.42 fps|60.55 fps|40.55 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|370.03 fps|191.65 fps|143.16 fps|96.08 fps|
 
-### RTX 5080 + i5-13600K + v3.2.0 build
+### RTX 5080 OC (C+550MHz | M+1999MHz @ 890mV) + i5-13600K + v3.2.0 build
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|420.26 fps|236.68 fps|161.35 fps|75.65 fps|34.55 fps
