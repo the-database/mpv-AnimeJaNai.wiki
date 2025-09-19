@@ -596,7 +596,7 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 
 
 ## RTX 3070 Ti
-### RTX 3070 Ti + Intel Core i5 12700 ([er-chisus](https://github.com/er-chisus)
+### RTX 3070 Ti + Intel Core i5 12700 ([er-chisus](https://github.com/er-chisus))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|170.94 fps|102.74 fps|72.59 fps|35.80 fps|16.02 fps
