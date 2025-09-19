@@ -596,8 +596,20 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 
 
 ## RTX 3070 Ti
-### RTX 3070 Ti + AMD Ryzen 5900x ([aloola18](https://github.com/aloola18))
+### RTX 3070 Ti + Intel Core i5 12700 ([er-chisus](https://github.com/er-chisus)
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|170.94 fps|102.74 fps|72.59 fps|35.80 fps|16.02 fps
+|2x (2x_UltraCompact)|303.71 fps|182.60 fps|129.40 fps|63.93 fps|28.63 fps
+|2x (2x_SuperUltraCompact)|691.69 fps|416.67 fps|300.67 fps|151.51 fps|68.41 fps
+|4x (2x_Compact+2x_Compact)|37.68 fps|21.44 fps|16.45 fps|10.78 fps|
+|4x (2x_Compact+2x_UltraCompact)|57.42 fps|32.90 fps|24.98 fps|15.81 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|94.72 fps|54.84 fps|40.68 fps|23.65 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|121.63 fps|70.98 fps|53.86 fps|33.33 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|66.10 fps|38.05 fps|29.50 fps|19.80 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|157.87 fps|90.73 fps|70.40 fps|47.79 fps|
 
+### RTX 3070 Ti + AMD Ryzen 5900x ([aloola18](https://github.com/aloola18))
 ||480x360|640x480|768x576|1280x720|1920x1080|
 |-|-|-|-|-|-|
 |2x (2x_Compact)|140.33 fps|85.47 fps|60.30 fps|30.65 fps|14.03 fps
