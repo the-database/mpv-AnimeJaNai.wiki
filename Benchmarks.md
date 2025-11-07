@@ -405,6 +405,20 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 |4x (2x_UltraCompact+2x_UltraCompact)|86.55 fps|47.72 fps|36.63 fps|24.40 fps|
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|207.87 fps|117.33 fps|90.60 fps|56.48 fps|
 
+## RTX 4070 Ti Super
+### RTX 4070 Ti Super + Ryzen 5 5600X
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|265.13 fps|143.37 fps|101.76 fps|49.04 fps|21.44 fps
+|2x (2x_UltraCompact)|458.24 fps|246.86 fps|176.18 fps|85.71 fps|37.54 fps
+|2x (2x_SuperUltraCompact)|961.73 fps|461.91 fps|368.08 fps|175.14 fps|82.11 fps
+|4x (2x_Compact+2x_Compact)|52.61 fps|29.34 fps|22.27 fps|15.06 fps|
+|4x (2x_Compact+2x_UltraCompact)|79.67 fps|44.41 fps|34.02 fps|21.44 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|131.53 fps|71.82 fps|54.71 fps|31.46 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|161.68 fps|91.22 fps|67.57 fps|43.09 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|91.21 fps|51.21 fps|39.28 fps|26.27 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|189.66 fps|104.48 fps|86.61 fps|57.51 fps|
+
 ## RTX 4070 Ti
 ### RTX 4070 TI (OC) + Ryzen 7 5800X3D (4.45 Ghz) + DDR4 64 GB 3466 Mhz [Bradjy]
 ||480x360|640x480|768x576|1280x720|1920x1080|
