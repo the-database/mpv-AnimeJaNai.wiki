@@ -36,6 +36,21 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 |4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|453.16 fps|256.69 fps|165.90 fps|116.90 fps|
 
 ## RTX 5080
+### RTX 5080 Inspire OC (C+550Mhz|M+2000Mhz @850mV) + 9800x3D(Custom PBO) + 32GB @6000Mhz + V3.2.1 build [Bradjy]
+||480x360|640x480|768x576|1280x720|1920x1080|
+|-|-|-|-|-|-|
+|2x (2x_Compact)|462.00 fps|268.18 fps|192.11 fps|95.80 fps|43.44 fps
+|2x (2x_UltraCompact)|729.06 fps|424.74 fps|303.74 fps|151.72 fps|68.90 fps
+|2x (2x_SuperUltraCompact)|1195.85 fps|732.04 fps|524.42 fps|258.40 fps|115.47 fps
+|4x (2x_Compact+2x_Compact)|99.31 fps|57.15 fps|44.34 fps|29.59 fps|
+|4x (2x_Compact+2x_UltraCompact)|139.58 fps|80.50 fps|61.92 fps|40.29 fps|
+|4x (2x_Compact+2x_SuperUltraCompact)|199.08 fps|112.65 fps|85.31 fps|52.47 fps|
+|4x (2x_UltraCompact+2x_SuperUltraCompact)|236.70 fps|133.46 fps|102.04 fps|65.68 fps|
+|4x (2x_UltraCompact+2x_UltraCompact)|156.96 fps|90.57 fps|70.23 fps|47.41 fps|
+|4x (2x_SuperUltraCompact+2x_SuperUltraCompact)|271.60 fps|153.52 fps|118.28 fps|79.95 fps|
+
+### Streaming to your friends?
+You can watch the upscaled anime and stream it just fine in real time. I have tested this on Discord and the sweet spot is at 1440p30fps. Performance loss should be about 1-2% or more depending on your hardware and the source of the anime (BluRay / WEB-DL).
 
 ### RTX 5080 OC (C+550MHz | M+1999MHz @ 890mV) + 9900X3D + v3.2.0 build
 ||480x360|640x480|768x576|1280x720|1920x1080|
