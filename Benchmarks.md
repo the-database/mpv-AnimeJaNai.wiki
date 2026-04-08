@@ -9,8 +9,8 @@ To generate benchmarks for your hardware, first ensure that you are running the 
 # Single Benchmarks
 Benchmarking a single resolution can be done via command line. For example to benchmark at 1080p only:
 ```
-C:\mpv-upscale-2x_animejanai-v3.2.2\vs-plugins\vsmlrt-cuda\trtexec --onnx="path/to/onnx.onnx" --saveEngine="path/to/onnx.engine" --stronglyTyped --optShapes=input:1x3x1080x1920 --builderOptimizationLevel=5 --tacticSources=-CUDNN,-CUBLAS,-CUBLAS_LT --skipInference
-C:\mpv-upscale-2x_animejanai-v3.2.2\vs-plugins\vsmlrt-cuda\trtexec --loadEngine="path/to/onnnx.engine" --stronglyTyped --optShapes=input:1x3x1080x1920 --warmUp=1000 --duration=10 --noDataTransfers --useCudaGraph --useSpinWait
+C:\mpv-upscale-2x_animejanai-v3.2.2\vs-plugins\vsmlrt-cuda\trtexec --onnx="C:\mpv-upscale-2x_animejanai-v3.2.2\animejanai\onnx\2x_AnimeJaNai_HD_V3_Compact.onnx" --saveEngine="C:\mpv-upscale-2x_animejanai-v3.2.2\animejanai\onnx\2x_AnimeJaNai_HD_V3_Compact.engine" --stronglyTyped --optShapes=input:1x3x1080x1920 --builderOptimizationLevel=5 --tacticSources=-CUDNN,-CUBLAS,-CUBLAS_LT --skipInference
+C:\mpv-upscale-2x_animejanai-v3.2.2\vs-plugins\vsmlrt-cuda\trtexec --loadEngine="C:\mpv-upscale-2x_animejanai-v3.2.2\animejanai\onnx\2x_AnimeJaNai_HD_V3_Compact.engine" --stronglyTyped --optShapes=input:1x3x1080x1920 --warmUp=1000 --duration=10 --noDataTransfers --useCudaGraph --useSpinWait
 ```
 
 # Benchmark Results - Nvidia GPU
