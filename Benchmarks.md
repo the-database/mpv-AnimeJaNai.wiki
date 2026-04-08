@@ -6,6 +6,13 @@ This page includes benchmarks for various hardware configurations tested against
 
 To generate benchmarks for your hardware, first ensure that you are running the latest `v3.2.0` release. Then launch `mpvnet.exe`, press `ctrl+E` to launch AnimeJaNaiConfEditor, and press the Run Benchmarks button on the bottom left of the window. After running benchmarks for several minutes, a `benchmark.txt` file will be saved at `mpv-upscale-2x_animejanai-v3.2.0\animejanai\benchmark.txt`. This contains the benchmark results in a table in markdown format which can be pasted directly to this wiki. If you have hardware which has not been benchmarked on this wiki and you would like to contribute, feel free to run a benchmark and paste your benchmark results to this wiki. Please include the GPU and CPU which were used in your benchmarks. 
 
+# Single Benchmarks
+Benchmarking a single resolution can be done via command line. For example to benchmark at 1080p only:
+```
+C:\mpv-upscale-2x_animejanai-v3.2.2\vs-plugins\vsmlrt-cuda\trtexec --onnx="path/to/onnx.onnx" --saveEngine="path/to/onnx.engine" --stronglyTyped --optShapes=input:1x3x1080x1920 --builderOptimizationLevel=5 --tacticSources=-CUDNN,-CUBLAS,-CUBLAS_LT --skipInference
+C:\mpv-upscale-2x_animejanai-v3.2.2\vs-plugins\vsmlrt-cuda\trtexec --loadEngine="path/to/onnnx.engine" --stronglyTyped --optShapes=input:1x3x1080x1920 --warmUp=1000 --duration=10 --noDataTransfers --useCudaGraph --useSpinWait
+```
+
 # Benchmark Results - Nvidia GPU
 
 ## RTX 5090
