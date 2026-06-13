@@ -1,3 +1,6 @@
+
+# The new benchmarks page for mpv-AnimeJaNai 3.4.0 and later is available at https://benchmarks.animejan.ai/. This page contains old benchmarks for reference. 
+
 # Overview
 
 This page includes benchmarks for various hardware configurations tested against various upscaling configurations, on mpv-AnimeJaNai versions 3.3.0 and older. In order to run 23.976 fps video smoothly in mpv, a benchmark fps of 30 or higher is recommended. 
