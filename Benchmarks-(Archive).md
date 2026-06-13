@@ -1,6 +1,6 @@
 # Overview
 
-This page includes benchmarks for various hardware configurations tested against various upscaling configurations. In order to run 23.976 fps video smoothly in mpv, a benchmark fps of 30 or higher is recommended. 
+This page includes benchmarks for various hardware configurations tested against various upscaling configurations, on mpv-AnimeJaNai versions 3.3.0 and older. In order to run 23.976 fps video smoothly in mpv, a benchmark fps of 30 or higher is recommended. 
 
 # Running Benchmarks
 
